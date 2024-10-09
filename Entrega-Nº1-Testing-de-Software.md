@@ -34,9 +34,9 @@ Docente:
 Martín Córdoba
 
 Alumnos: 
-Bautista Araujo
-Marcelo Doffo
-Julián Taborda
+- Bautista Araujo
+- Marcelo Doffo
+- Julián Taborda
 
 
 Estado Inicial del Proyecto
